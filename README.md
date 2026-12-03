@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Nevin Sasi
 
-<!--
-**nevinsasi/nevinsasi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Business analytics postgraduate with four years of commercial finance experience at Wipro, across deal pricing and bid support, contract and revenue finance, and order-to-cash.
 
-Here are some ideas to get you started:
+I'm completing a Master of Business Analytics at Deakin University (June 2027) and looking for graduate and early-career roles in business analysis, finance analysis, pricing analysis, data analytics and finance operations, based in Melbourne.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Projects
+
+| Project | What it shows | Tools |
+|---|---|---|
+| [Meter Data Quality and Anomaly Detection](https://github.com/nevinsasi/meter-data-quality-sql) | Finding missing records and bad meter readings with SQL, and building expected ranges a daily dashboard can alert against | Supabase, PostgreSQL |
+
+---
+
+## Skills
+
+**Analytics:** SQL, PostgreSQL, Supabase, BigQuery, Python, RapidMiner, Power BI, Tableau, Pentaho Data Integration, MySQL Workbench
+
+**Finance:** Deal pricing and bid support, margin and GOP analysis, sensitivity and scenario analysis, contract review, revenue recognition, order to cash, accounts receivable, variance analysis, SAP S/4 HANA
+
+---
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/nevinsasi/)
