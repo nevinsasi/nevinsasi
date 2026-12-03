@@ -1,8 +1,6 @@
-# Hi, I'm Nevin Sasi
+# Nevin Sasi
 
-Business analytics postgraduate with four years of commercial finance experience at Wipro, across deal pricing and bid support, contract and revenue finance, and order-to-cash.
-
-I'm completing a Master of Business Analytics at Deakin University (June 2027) and looking for graduate and early-career roles in business analysis, finance analysis, pricing analysis, data analytics and finance operations, based in Melbourne.
+Hello! I am a Business analytics postgraduate with four years of commercial finance experience at Wipro, across deal pricing and bid support, contract and revenue finance, and order-to-cash. I'm completing a Master of Business Analytics at Deakin University (June 2027) and looking for graduate and early-career roles in business analysis, finance analysis, pricing analysis, data analytics and finance operations, based in Melbourne.
 
 ---
 
