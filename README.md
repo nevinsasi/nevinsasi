@@ -22,4 +22,5 @@ Hello! I am a Business analytics postgraduate with four years of commercial fina
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/nevinsasi/) Email - nevincalicut@gmail.com
+[LinkedIn](https://www.linkedin.com/in/nevinsasi/) 
+Email - nevincalicut@gmail.com
